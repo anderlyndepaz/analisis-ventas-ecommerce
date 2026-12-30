@@ -1,0 +1,4 @@
+salida/
+*.xlsx
+.env
+__pycache__/

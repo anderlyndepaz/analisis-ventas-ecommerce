@@ -1,0 +1,7 @@
+Filas originales: 541909
+Duplicados exactos: -5268
+Códigos que no son productos: -2989
+Precio cero o negativo: -2480
+Cantidad incoherente: 0
+Filas finales: 531172
+Filas sin cliente (se conservan): 131516
